@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="it" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>FAQ — Primo Tempo Café</title>
+<meta name="description" content="Domande frequenti sul Primo Tempo Café: partite, prenotazioni demo, allergeni, opzioni vegetariane e vegane.">
+<meta name="theme-color" content="#274C40">
+<link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+<script>document.documentElement.className="js";</script>
+<!-- Google Fonts (richiesta esterna facoltativa: se non disponibile si usano i font di sistema) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Manrope:wght@600;700;800&amp;display=swap">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/pages.css">
+<script src="js/data.js" defer></script>
+<script src="js/art.js" defer></script>
+<script src="js/main.js" defer></script>
+<script src="js/faq.js" defer></script>
+</head>
+<body class="page-faq">
+<a class="skip-link" href="#contenuto">Vai al contenuto</a>
+<div class="topbar"><div class="container topbar__in"><span><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span data-today-hours>Bar dalle 7:00 · cucina a pranzo e cena (orari demo)</span></span><span class="topbar__demo"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>Progetto dimostrativo: menu, prezzi e palinsesto non reali</span></div></div>
+<header class="site-header">
+  <div class="container header__in">
+    <a class="brand" href="index.html" aria-label="Primo Tempo Café, torna alla home"><svg class="brand__mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="16" fill="#274C40"/><circle cx="32" cy="32" r="17" fill="none" stroke="#F7F3EC" stroke-width="3.5"/><line x1="32" y1="8" x2="32" y2="56" stroke="#F7F3EC" stroke-width="3.5"/><circle cx="32" cy="32" r="5" fill="#BA8B4A"/></svg><span class="brand__name">Primo Tempo Café<small>Bar · cucina · sport</small></span></a>
+    <nav class="nav" aria-label="Navigazione principale"><ul class="nav__list"><li class="nav__item"><a class="nav__link" href="menu.html">Menù</a><button type="button" class="nav__subtoggle" aria-expanded="false" aria-controls="sub-menu-cat"><span class="visually-hidden">Mostra le categorie del menù</span><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></button><ul class="nav__sub" id="sub-menu-cat"><li><a href="menu.html?cat=panini">Panini</a></li><li><a href="menu.html?cat=piadine">Piadine</a></li><li><a href="menu.html?cat=hamburger">Hamburger</a></li><li><a href="menu.html?cat=pizze">Pizze</a></li><li><a href="menu.html?cat=patatine">Patatine</a></li><li><a href="menu.html?cat=caffetteria">Caffetteria</a></li><li><a href="menu.html?cat=bibite">Bibite</a></li><li><a href="menu.html?cat=drink">Birre e drink</a></li></ul></li><li class="nav__item"><a class="nav__link" href="personalizza.html">Personalizza</a></li><li class="nav__item"><a class="nav__link" href="sport.html">Sport</a></li><li class="nav__item"><a class="nav__link" href="eventi.html">Eventi</a></li><li class="nav__item"><a class="nav__link" href="locale.html">Il locale</a></li><li class="nav__item"><a class="nav__link" href="faq.html" aria-current="page">FAQ</a></li><li class="nav__item"><a class="nav__link" href="contatti.html">Contatti</a></li></ul></nav>
+    <div class="header__actions">
+      <button type="button" class="summary-btn" data-open-summary aria-haspopup="dialog" aria-controls="mio-menu"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 5h11M9 12h11M9 19h11"/><circle cx="4.5" cy="5" r="1.2"/><circle cx="4.5" cy="12" r="1.2"/><circle cx="4.5" cy="19" r="1.2"/></svg><span class="summary-btn__label">Il mio menù</span><span class="count-badge" data-summary-count data-empty="true" aria-hidden="true">0</span><span class="visually-hidden" data-summary-sr>0 prodotti</span></button>
+      <a class="btn btn--primary btn--sm header__cta" href="prenota.html">Prenota</a>
+      <button type="button" class="icon-btn burger" aria-expanded="false" aria-controls="drawer" aria-label="Apri il menu di navigazione"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+</header>
+<div class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="Menu di navigazione" hidden>
+  <div class="drawer__head"><a class="brand" href="index.html"><svg class="brand__mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="16" fill="#274C40"/><circle cx="32" cy="32" r="17" fill="none" stroke="#F7F3EC" stroke-width="3.5"/><line x1="32" y1="8" x2="32" y2="56" stroke="#F7F3EC" stroke-width="3.5"/><circle cx="32" cy="32" r="5" fill="#BA8B4A"/></svg><span class="brand__name">Primo Tempo Café<small>Bar · cucina · sport</small></span></a><button type="button" class="icon-btn" data-close-drawer aria-label="Chiudi il menu"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <div class="drawer__body">
+    <ul class="drawer__list"><li><div class="drawer__row"><a class="drawer__link" href="menu.html">Menù</a><button type="button" class="icon-btn" data-drawer-toggle aria-expanded="false" aria-controls="drawer-sub-cat"><span class="visually-hidden">Mostra le categorie del menù</span><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></button></div><ul class="drawer__sub" id="drawer-sub-cat" hidden><li><a href="menu.html?cat=panini">Panini</a></li><li><a href="menu.html?cat=piadine">Piadine</a></li><li><a href="menu.html?cat=hamburger">Hamburger</a></li><li><a href="menu.html?cat=pizze">Pizze</a></li><li><a href="menu.html?cat=patatine">Patatine</a></li><li><a href="menu.html?cat=caffetteria">Caffetteria</a></li><li><a href="menu.html?cat=bibite">Bibite</a></li><li><a href="menu.html?cat=drink">Birre e drink</a></li></ul></li><li><a class="drawer__link" href="personalizza.html">Personalizza</a></li><li><a class="drawer__link" href="sport.html">Sport</a></li><li><a class="drawer__link" href="eventi.html">Eventi</a></li><li><a class="drawer__link" href="locale.html">Il locale</a></li><li><a class="drawer__link" href="faq.html" aria-current="page">FAQ</a></li><li><a class="drawer__link" href="contatti.html">Contatti</a></li></ul>
+    <div class="drawer__foot">
+      <a class="btn btn--primary btn--block" href="prenota.html">Prenota un tavolo</a>
+      <button type="button" class="btn btn--block" data-open-summary><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 5h11M9 12h11M9 19h11"/><circle cx="4.5" cy="5" r="1.2"/><circle cx="4.5" cy="12" r="1.2"/><circle cx="4.5" cy="19" r="1.2"/></svg>Il mio menù</button>
+      <p>Progetto dimostrativo: nessun ordine o prenotazione viene inviato.</p>
+    </div>
+  </div>
+</div>
+<main id="contenuto" tabindex="-1">
+<section class="page-hero">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Percorso"><ol><li><a href="index.html">Home</a></li><li><span aria-current="page">FAQ</span></li></ol></nav>
+    <h1>Domande frequenti</h1>
+    <p class="lead">Partite, prenotazioni, allergeni, opzioni vegetariane e tutto quello che ci chiedono più spesso.</p>
+  </div>
+</section>
+<section class="section section--tight">
+  <div class="container faq-layout">
+    <div class="accordion" data-accordion data-faq><noscript><p>Attiva JavaScript per leggere le risposte.</p></noscript></div>
+    <aside class="aside-card faq-aside">
+      <h2 class="h-sm">Non trovi la risposta?</h2>
+      <p class="muted">Nella versione reale potrai scrivere al locale. In questa demo il modulo mostra solo un riepilogo.</p>
+      <div class="btn-row"><a class="btn btn--primary btn--sm" href="contatti.html">Contatti</a><a class="btn btn--sm" href="locale.html#orari">Orari</a></div>
+    </aside>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <a class="brand" href="index.html"><svg class="brand__mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="16" fill="#274C40"/><circle cx="32" cy="32" r="17" fill="none" stroke="#F7F3EC" stroke-width="3.5"/><line x1="32" y1="8" x2="32" y2="56" stroke="#F7F3EC" stroke-width="3.5"/><circle cx="32" cy="32" r="5" fill="#BA8B4A"/></svg><span class="brand__name">Primo Tempo Café<small>Bar · cucina · sport</small></span></a>
+        <p>Colazione, pranzo veloce, aperitivo e serate partita. Panini, piadine, hamburger, pizze farcite e patatine.</p>
+        <div class="social">
+          <button type="button" class="icon-btn" data-demo="whatsapp" aria-label="WhatsApp (demo, non attivo)"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 5h16v11H9l-5 4V5Z"/></svg></button>
+          <button type="button" class="icon-btn" data-demo="instagram" aria-label="Instagram (demo, non collegato)"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="6" width="18" height="14" rx="3"/><circle cx="12" cy="13" r="3.5"/><path d="M8 6l1.5-2h5L16 6"/></svg></button>
+          <button type="button" class="icon-btn" data-demo="facebook" aria-label="Facebook (demo, non collegato)"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="m8.2 10.8 7.6-3.6M8.2 13.2l7.6 3.6"/></svg></button>
+        </div>
+      </div>
+      <nav aria-label="Link del footer"><h2>Esplora</h2><ul class="footer__list">
+        <li><a href="menu.html">Menù</a></li><li><a href="personalizza.html">Componi il panino</a></li><li><a href="sport.html">Sport e partite</a></li><li><a href="eventi.html">Eventi</a></li><li><a href="locale.html">Il locale</a></li><li><a href="prenota.html">Prenota</a></li><li><a href="faq.html">FAQ</a></li><li><a href="privacy.html">Privacy</a></li>
+      </ul></nav>
+      <div><h2>Orari (demo)</h2><dl class="hours-mini" data-hours-mini><div><dt>Mar – Dom</dt><dd>Bar dal mattino a sera</dd></div><div><dt>Lunedì</dt><dd>Chiuso</dd></div></dl></div>
+      <div><h2>Contatti</h2><ul class="info-list">
+        <li><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span data-info-address>Via dell'Esempio 12, 00000 Città Demo</span></li>
+        <li><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg><span data-info-email>ciao@primotempo.example</span></li>
+        <li><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg><span>Numero non pubblicato nella demo</span></li>
+      </ul><p style="margin-top:14px"><a href="contatti.html">Scrivici (demo)</a></p></div>
+    </div>
+    <div class="footer__bottom">
+      <p>© <span data-year>2026</span> Primo Tempo Café — locale fittizio, progetto portfolio. Menu, prezzi, allergeni, eventi e palinsesto sono dimostrativi. Nessun ordine, prenotazione o messaggio viene inviato. DAZN e Sky sono citati solo come etichette informative, senza affiliazione.</p>
+      <p><a href="privacy.html">Privacy della demo</a></p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
